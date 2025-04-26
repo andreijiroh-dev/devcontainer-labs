@@ -1,0 +1,194 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/docker-in-docker
+{
+	"name": "@andreijiroh-dev/devcontainer-meta",
+	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
+	"image": "mcr.microsoft.com/devcontainers/base:bullseye",
+
+	"features": {
+		"ghcr.io/devcontainers/features/docker-in-docker:2": {
+			"version": "latest",
+			"enableNonRootDocker": "true",
+			"moby": "true"
+		},
+		"ghcr.io/devcontainers/features/node:1": {
+			"nodeGypDependencies": true,
+			"installYarnUsingApt": true,
+			"version": "lts",
+			"pnpmVersion": "latest",
+			"nvmVersion": "latest"
+		},
+		"ghcr.io/devcontainers/features/python:1": {
+			"installTools": true,
+			"enableShared": true,
+			"installJupyterlab": true,
+			"version": "latest"
+		},
+		"ghcr.io/rjfmachado/devcontainer-features/cloud-native:1": {
+			"kubectl": "latest",
+			"helm": "latest",
+			"kubelogin": "latest",
+			"azwi": "latest",
+			"flux": "latest",
+			"cilium": "latest"
+		},
+		"ghcr.io/itsmechlark/features/1password:1": {
+			"version": "latest"
+		},
+		"ghcr.io/dlouwers/devcontainer-features/devbox:1": {},
+		"ghcr.io/devcontainers/features/github-cli:1": {
+			"installDirectlyFromGitHubRelease": true,
+			"version": "latest"
+		},
+		"ghcr.io/devcontainers/features/nix:1": {
+			"multiUser": true,
+			"useAttributePath": true,
+			"version": "latest"
+		},
+		"ghcr.io/devcontainers-community/features/direnv:1": {
+			"version": "latest"
+		},
+		"ghcr.io/joshuanianji/devcontainer-features/github-cli-persistence:1": {},
+		"ghcr.io/itsmechlark/features/doppler:2": {
+			"version": "latest"
+		},
+		"ghcr.io/skriptfabrik/devcontainer-features/gitlab-cli:1": {
+			"version": "latest"
+		}
+	},
+
+	// Use 'forwardPorts' to make a list of ports inside the container available locally.
+	// "forwardPorts": [],
+
+	// Use 'postCreateCommand' to run commands after the container is created.
+	// "postCreateCommand": "docker --version",
+
+	// Configure tool-specific properties.
+	"customizations": {
+		"codespaces": {
+			"repositories": {
+				"recaptime-dev/*": {
+					"permissions": {
+						"actions": "write",
+						"checks": "write",
+						"contents": "write",
+						"deployments": "write",
+						"discussions": "write",
+						"issues": "write",
+						"packages": "read",
+						"pages": "write",
+						"pull_requests": "write",
+						"repository_projects": "write",
+						"statuses": "write",
+						"workflows": "write"
+					}
+				},
+				"internal-recaptime-dev": {
+					"permissions": {
+						"actions": "write",
+						"checks": "write",
+						"contents": "write",
+						"deployments": "write",
+						"discussions": "write",
+						"issues": "write",
+						"packages": "read",
+						"pages": "write",
+						"pull_requests": "write",
+						"repository_projects": "write",
+						"statuses": "write",
+						"workflows": "write"
+					}
+				},
+				"lorebooks-wiki/*": {
+					"permissions": {
+						"actions": "write",
+						"checks": "write",
+						"contents": "write",
+						"deployments": "write",
+						"discussions": "write",
+						"issues": "write",
+						"packages": "read",
+						"pages": "write",
+						"pull_requests": "write",
+						"repository_projects": "write",
+						"statuses": "write",
+						"workflows": "write"
+					}
+				},
+				"stellapent-wiki": {
+					"permissions": {
+						"actions": "write",
+						"checks": "write",
+						"contents": "write",
+						"deployments": "write",
+						"discussions": "write",
+						"issues": "write",
+						"packages": "read",
+						"pages": "write",
+						"pull_requests": "write",
+						"repository_projects": "write",
+						"statuses": "write",
+						"workflows": "write"
+					}
+				},
+				"awesome-neurodiversity": {
+					"permissions": {
+						"actions": "write",
+						"checks": "write",
+						"contents": "write",
+						"deployments": "write",
+						"discussions": "write",
+						"issues": "write",
+						"packages": "read",
+						"pages": "write",
+						"pull_requests": "write",
+						"repository_projects": "write",
+						"statuses": "write",
+						"workflows": "write"
+					}
+				},
+				"ajhalili2006/*": {
+					"permissions": {
+						"actions": "write",
+						"checks": "write",
+						"contents": "write",
+						"deployments": "write",
+						"discussions": "write",
+						"issues": "write",
+						"packages": "read",
+						"pages": "write",
+						"pull_requests": "write",
+						"repository_projects": "write",
+						"statuses": "write",
+						"workflows": "write"
+					}
+				},
+				"andreijiroh-dev/*": {
+					"permissions": {
+						"actions": "write",
+						"checks": "write",
+						"contents": "write",
+						"deployments": "write",
+						"discussions": "write",
+						"issues": "write",
+						"packages": "read",
+						"pages": "write",
+						"pull_requests": "write",
+						"repository_projects": "write",
+						"statuses": "write",
+						"workflows": "write"
+					}
+				}
+			}
+		},
+		"vscode": {
+			"settings": {
+				"git.alwaysSignOff": true,
+				"git.autoStash": true
+			}
+		}
+	}
+
+	// Uncomment to connect as root instead. More info: https://aka.ms/dev-containers-non-root.
+	// "remoteUser": "root"
+}
